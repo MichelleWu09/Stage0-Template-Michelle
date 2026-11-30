@@ -22,12 +22,12 @@ void main() {
     // if that is true, print "Calibrating", then increase calibrationTime by one
     // when calibrationTime is no longer less than 5, print "Done!"
     int calibrationTime;
-
-
-
-
-
-
+    calibrationTime = 0;
+    while (calibrationTime < 5){
+        System.out.println("Calibrating");
+        calibrationTime ++;
+    }
+    System.out.println("Done!");
 
     // Create a for loop that has a new integer variable named `timer`
     // that is set to 15. Check for when `timer` is greater than or equal to 0,
@@ -35,10 +35,11 @@ void main() {
     // Inside the for loop, include a print statement that prints "time left "
     // and the variable `timer`
 
-
-
-
-
+    int timer = 15;
+    while (timer > 0){
+        System.out.println("time left " + timer);
+        timer --;
+    }
 
     // First, create a for loop that has a new integer variable named
     // `timer` that is set to 15. The for loop checks if `timer` is
@@ -46,6 +47,13 @@ void main() {
     // Inside the for loop, have an if statement that checks if `timer`
     // is less than or equal to 0. If so, set the drivetrain speed to 0
     // If the `timer` is less than or equal to 15, set the speed to one
+    for (int timer2 = 15; timer2 >= 0; timer2 --){
+        if (timer2 <= 0){
+            drivetrain.setThrottle(0);
+        } else if (timer2 <= 15){
+            drivetrain.setThrottle(1);
+        }
+    }
 
 
 }
